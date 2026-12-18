@@ -17,6 +17,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import TeamSlider from "@/components/TeamSlider";
+import HeroVideo from "@/components/HeroVideo";
 // import PartnersSlider from "@/components/PartnersSlider";
 
 export default async function Home() {
@@ -24,41 +25,60 @@ export default async function Home() {
   return (
     <main className="bg-white text-black">
       {/* ================= HERO ================= */}
-      <section className="relative min-h-[75vh] md:min-h-[85vh] h-auto flex items-center justify-center text-center px-6 py-20 md:py-0">
-        <Image
-          src="/images/qur.jpg"
+      <section className="relative w-full min-h-screen flex items-center overflow-hidden">
+        <HeroVideo
+          videoSrc="/videos/hero.mp4"
+          posterSrc="/images/qur.jpg"
           alt="AL Haram Home"
-          fill
-          priority
-          className="object-cover object-center"
         />
 
-        <div className="absolute inset-0 bg-black/60" />
+        {/* Atmospheric gradient overlay for readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/25" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/35" />
 
-        <div className="relative z-10 max-w-4xl pt-10 md:pt-20 px-4 text-white">
-          <h1 className="text-3xl sm:text-4xl md:text-7xl font-bold leading-[0.8] mb-6 tracking-tight">
-            AL HARAM<br />
-            <span className="text-[22px] md:text-4xl font-semibold opacity-90 block mt-2">Institute</span>
-            <div className="mt-4">
-              <span className="text-[14px] md:text-[20px] italic font-serif text-[#33744D] tracking-normal">Where Knowledge Guides the Future</span>
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pt-24 pb-20 text-left text-white">
+          <div className="max-w-2xl">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-[1.05] tracking-tight mb-4">
+              <span className="block text-white/90 text-2xl sm:text-3xl md:text-4xl font-semibold mb-2">
+                Welcome to
+              </span>
+              <span className="block bg-gradient-to-r from-white via-white to-[#7ee0a3] bg-clip-text text-transparent">
+                AL HARAM
+              </span>
+              <span className="block text-2xl sm:text-3xl md:text-5xl font-bold text-white/95 mt-1">
+                Institute
+              </span>
+            </h1>
+
+            <p className="text-sm sm:text-base md:text-xl italic font-serif text-white/85 mb-8">
+              Where Knowledge Guides the Future
+            </p>
+
+            <div className="flex flex-wrap items-center gap-4">
+              <Link
+                href="/learn-more"
+                className="px-7 py-3 rounded-full bg-white text-black hover:bg-white/90 transition-all duration-300 hover:-translate-y-0.5 text-sm md:text-base font-semibold shadow-lg"
+              >
+                Learn More
+              </Link>
+              <Link
+                href="/about"
+                className="px-7 py-3 rounded-full bg-white/5 backdrop-blur-md border border-white/40 text-white hover:bg-white/15 transition-all duration-300 hover:-translate-y-0.5 text-sm md:text-base font-semibold"
+              >
+                About Us
+              </Link>
             </div>
-          </h1>
-
-          <Link href="/learn-more">
-            <button
-              className="px-8 py-2 md:px-8 md:py-3 rounded-full mb-6 md:mb-13
-bg-white/10 backdrop-blur-md 
-border border-white/30 
-text-white 
-hover:bg-white/20 
-transition-all duration-300 
-hover:-translate-y-1 
-text-sm md:text-base font-medium shadow-lg -mt-5 cursor-pointer"
-            >
-              Learn More
-            </button>
-          </Link>
+          </div>
         </div>
+
+        {/* Scroll down indicator */}
+        <a
+          href="#excellence"
+          aria-label="Scroll to content"
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 w-6 h-10 rounded-full border-2 border-white/50 flex justify-center pt-2 hover:border-white transition-colors"
+        >
+          <span className="w-1 h-2 bg-white/85 rounded-full animate-bounce" />
+        </a>
       </section>
 
       {/* ================= NEWS SCROLL ================= */}

@@ -127,8 +127,8 @@ export default function AboutPage() {
       </section>
 
       {/* ================= OUR TEAM ================= */}
-      <section className="py-12 md:py-20 px-6 bg-white text-black">
-        <div className="flex items-center justify-center gap-4 md:gap-6 mb-12 md:mb-16">
+      <section className="py-8 md:py-12 px-4 md:px-6 bg-white text-black">
+        <div className="flex items-center justify-center gap-4 md:gap-6 mb-6 md:mb-8">
           <span className="w-20 md:w-70 h-px bg-gradient-to-l from-[#33744D] to-[#33744D]/15" />
           <p className="text-lg md:text-xl tracking-[0.2em] md:tracking-[0.35em] text-[#33744D] uppercase font-bold text-center">
             OUR TEAM
@@ -136,7 +136,7 @@ export default function AboutPage() {
           <span className="w-20 md:w-70 h-px bg-gradient-to-r from-[#33744D] to-[#33744D]/15" />
         </div>
 
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <TeamSlider />
         </div>
       </section>
