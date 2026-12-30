@@ -57,8 +57,9 @@ export default function TeamSlider() {
 
             {/* Badge, Name & Role */}
             <div className="relative flex-1 flex flex-col items-center justify-center text-center px-2 sm:px-5 pt-5 sm:pt-6 pb-3.5 sm:pb-4 md:pb-5 bg-white">
-              <span className="absolute -top-3 sm:-top-3.5 left-1/2 -translate-x-1/2 px-3 sm:px-4 py-0.5 rounded-full bg-[#33744D] text-white text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-widest shadow-sm border-2 border-white">
-                {leader.badge}
+              <span className="absolute -top-3 sm:-top-3.5 left-1/2 -translate-x-1/2 px-3 sm:px-4 py-0.5 rounded-full bg-[#33744D] text-white text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-wider sm:tracking-widest shadow-sm border-2 border-white whitespace-nowrap">
+                <span className="sm:hidden">{leader.badge} &amp; Founder</span>
+                <span className="hidden sm:inline">{leader.badge}</span>
               </span>
 
               <h3 className="text-[11px] sm:text-base md:text-lg font-bold uppercase text-black group-hover:text-[#33744D] transition-colors leading-snug tracking-tight">
